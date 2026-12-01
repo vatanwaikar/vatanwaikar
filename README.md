@@ -1,100 +1,183 @@
+
 <h1 align="center">Hi 👋, I'm Vatan Namdev Waikar</h1>
-<h3 align="center">A Passionate Full Stack Java Developer</h3>
+<h3 align="center">Full Stack Java Developer | Java | Spring Boot | React.js | Microservices</h3>
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Java+Developer;Backend+Development+with+Spring+Boot;Building+Scalable+Web+Applications;React.js+%7C+Microservices+%7C+REST+APIs&center=true&width=650&height=45">
+</p>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=vatanwaikar&label=Profile%20views&color=0e75b6&style=flat" alt="vatanwaikar" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vatanwaikar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-### 🚀 About Me
-- 🔭 I’m currently working on **Admission Management System**
-- 🌱 I’m improving my skills in **Microservices, AWS, and React Integration with Spring Boot**
-- 💡 I love solving challenging backend problems and building scalable systems
-- 🎯 I focus on **clean architecture, optimized queries, and secure APIs**
-- 📱 My Android app is live on the Play Store → [Vartman Nirnay App](https://play.google.com/store/search?q=vartman+nirnay+app&c=apps&hl=en)
-- 💬 Ask me about **Spring Boot, REST APIs, MySQL, Hibernate, React, Java Collections**
-- 📫 How to reach me: **vatanwaikar@gmail.com**
-- ⚡ Fun fact: *I once debugged a tricky bug in my dreams and woke up with the solution 😄*
+## 🚀 About Me
+
+I'm a Full Stack Java Developer with 5+ years of professional experience in developing scalable, secure, and high-performance web applications.
+
+- 💻 Experienced in Java, Spring Boot, React.js, and Microservices.
+- 🔧 Skilled in developing RESTful APIs and backend business logic.
+- 🎨 Experienced in building responsive frontend applications using React.js.
+- 🔐 Implemented JWT-based authentication and authorization.
+- ⚡ Worked with Redis caching and HikariCP for performance optimization.
+- 💳 Integrated payment gateways such as Razorpay.
+- 🗄️ Experienced in MySQL database design and query optimization.
+- 🚀 Interested in building scalable backend systems and distributed applications.
+- 📱 Contributed to VartmanNirnay, an online test series platform.
+
+💬 Ask me about **Java, Spring Boot, React.js, REST APIs, Microservices, MySQL, Hibernate, and JWT.**
+
+📫 Reach me at: **vatanwaikar@gmail.com**
 
 ---
 
-### 🧠 Tech Stack
+## 💼 Professional Experience
 
-#### 💻 Programming Languages
-- Java (Core & Advanced)
+**Full Stack Java Developer**
+- POTENTIAL IT HUB INDIA PVT LTD
+- April 2023 – November 2026
+
+**Java Developer**
+- HELIXPRO SOLUTIONS PVT. LTD.
+- June 2021 – November 2022
+
+---
+
+## 🧠 Technical Skills
+
+### Programming Languages
+- Java
 - JavaScript
+- SQL
 
-#### 🧩 Frameworks & Libraries
-- **Backend:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, RESTful APIs, Microservices  
-- **Frontend:** React.js, HTML5, CSS3, Bootstrap, Material UI
+### Backend Development
+- Core Java
+- Spring Boot
+- Spring MVC
+- Spring Data JPA
+- Hibernate
+- Microservices Architecture
+- RESTful APIs
+- JDBC
 
-#### 🗄️ Database
-- MySQL, SQL
+### Frontend Development
+- React.js
+- HTML5
+- CSS3
+- Bootstrap
+- Material UI
 
-#### 🧰 Tools & Platforms
-- Maven, Git, GitHub, STS (Spring Tool Suite), Postman, Tomcat Server
+### Database & Performance
+- MySQL
+- Redis
+- HikariCP
 
-#### ☁️ Cloud & DevOps
-- AWS (Basics)
+### Security & Integrations
+- JWT Authentication & Authorization
+- Role-Based Access Control
+- Razorpay Payment Gateway Integration
 
-#### 📚 Coursework
-- OOP (Object-Oriented Programming)
-- RDBMS (Relational Database Management System)
+### Tools & Technologies
+- Git & GitHub
+- Maven
+- Postman
+- Swagger
+- Apache Tomcat
+- Spring Tool Suite
+- Docker
+- Kubernetes
+- CI/CD
 
 ---
 
-### 📂 Projects
+## 📂 Featured Projects
 
-#### 🔹 [Admission Management System](https://github.com/vatanwaikar/)
-A full-stack project built using **Spring Boot, React, MySQL** — managing student admissions, courses, and seat allocations dynamically.
+### 1. VartmanNirnay – Online Test Series Platform
 
-#### 🔹 [Vartman Nirnay App](https://play.google.com/store/search?q=vartman+nirnay+app&c=apps&hl=en)
-A real-world Android app available on Google Play Store — built with a focus on **performance and usability**.
+A full-stack online test series platform that allows users to purchase and attempt tests, view performance analytics, and track rankings.
+
+**Key Contributions:**
+- Developed backend services using Java and Spring Boot.
+- Built responsive frontend modules using React.js.
+- Implemented JWT authentication and authorization.
+- Integrated Razorpay payment gateway.
+- Used Redis caching for performance optimization.
+- Optimized database connection management using HikariCP.
+- Worked on Docker, Kubernetes, and CI/CD deployment.
+
+**Tech Stack:** Java, Spring Boot, React.js, MySQL, Hibernate, Redis, JWT, Razorpay.
+
+### 2. Super Admin Management Platform
+
+A centralized management platform designed to connect and manage multiple applications and microservices.
+
+**Key Contributions:**
+- Developed centralized management dashboard using React.js.
+- Built backend services using Java and Spring Boot.
+- Integrated multiple applications through REST APIs.
+- Implemented role-based access control and permission validation.
+- Managed GET, POST, and PUT operations based on user permissions.
+- Implemented secure authentication and authorization.
+
+**Tech Stack:** Java, Spring Boot, React.js, MySQL, Microservices, REST APIs, JWT.
+
+### 3. Admission Management System
+
+A full-stack application designed to manage student admissions, courses, and seat allocation workflows.
+
+**Tech Stack:** Java, Spring Boot, React.js, MySQL.
 
 ---
 
-### 🌐 Connect with Me
+## 🛠️ Languages and Tools
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/vatanwaikar/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://github.com/vatanwaikar" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" />
-  </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="45" height="45" alt="Spring"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" alt="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="45" height="45" alt="Redis"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML5"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS3"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45" alt="Bootstrap"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45" alt="Docker"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="45" height="45" alt="Kubernetes"/>
 </p>
 
 ---
 
-### 🛠️ Languages and Tools
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vatanwaikar&show_icons=true&theme=react" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vatanwaikar&theme=react" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vatanwaikar&layout=compact&theme=react" alt="Top Languages"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original-wordmark.svg" alt="maven" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
+  <a href="https://www.linkedin.com/in/vatanwaikar/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/vatanwaikar" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
 </p>
 
 ---
 
-### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vatanwaikar&theme=react" alt="streak" />
+  <i>"Great software is built with clean code, continuous learning, and problem-solving."</i>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vatanwaikar&layout=compact&theme=react" alt="languages" />
-</p>
-
----
-
-### 🧭 Quote
-> *“Code is like humor. When you have to explain it, it’s bad.”* – Cory House
